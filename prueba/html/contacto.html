@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Equipo 2 — Contáctanos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=Barlow:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="../css/contacto.css"/>
+</head>
+<body>
+
+  <header>
+    <div class="logo">EQUIPO 2</div>
+    <nav>
+      <a href="../index.html">Inicio</a>
+      <a href="contacto.html" class="active">Contáctanos</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="contact-box">
+      <p class="eyebrow">Estamos aquí</p>
+      <h1>Contáctanos</h1>
+      <p class="intro">Cuéntanos sobre tu proyecto. Nos pondremos en contacto contigo en menos de 24 horas.</p>
+
+      <div class="field">
+        <label for="f-nombre">Nombre</label>
+        <input id="f-nombre" type="text" placeholder="Tu nombre completo"/>
+      </div>
+      <div class="field">
+        <label for="f-email">Correo electrónico</label>
+        <input id="f-email" type="email" placeholder="correo@ejemplo.com"/>
+      </div>
+      <div class="field">
+        <label for="f-mensaje">Mensaje</label>
+        <textarea id="f-mensaje" placeholder="Describe tu proyecto o consulta..."></textarea>
+      </div>
+
+      <button id="btn" onclick="enviar()">Enviar mensaje →</button>
+      <p id="ok"  class="msg">✓ Mensaje enviado. Te respondemos en menos de 24 h.</p>
+      <p id="err" class="msg">✗ Error al enviar. Inténtalo de nuevo.</p>
+    </div>
+  </main>
+
+  <footer>EQUIPO 2 © 2026</footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script type="text/javascript" src="../js/contacto.js"></script>
+</body>
+</html>
